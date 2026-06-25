@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Aaradhya</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #fdf8f2;
+      color: #2d1f0e;
+      line-height: 1.7;
+      padding: 0 16px;
+    }
+    .container { max-width: 760px; margin: 0 auto; padding: 48px 0 80px; }
+    .brand {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 40px;
+    }
+    .brand-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: #c44b1a; display: flex; align-items: center;
+      justify-content: center; font-size: 24px;
+    }
+    .brand-name { font-size: 22px; font-weight: 700; color: #c44b1a; }
+    h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; color: #1a0d00; }
+    .updated { font-size: 14px; color: #8a6a4a; margin-bottom: 36px; }
+    .intro {
+      background: #fff7ef; border-left: 4px solid #c44b1a;
+      padding: 16px 20px; border-radius: 0 8px 8px 0;
+      margin-bottom: 36px; font-size: 15px;
+    }
+    h2 {
+      font-size: 20px; font-weight: 700; color: #c44b1a;
+      margin: 36px 0 12px; padding-bottom: 6px;
+      border-bottom: 1px solid #f0dece;
+    }
+    p { margin-bottom: 14px; font-size: 15px; }
+    ul { padding-left: 20px; margin-bottom: 14px; }
+    li { font-size: 15px; margin-bottom: 6px; }
+    .data-table {
+      width: 100%; border-collapse: collapse; margin: 16px 0 20px; font-size: 14px;
+    }
+    .data-table th {
+      background: #c44b1a; color: #fff;
+      padding: 10px 14px; text-align: left; font-weight: 600;
+    }
+    .data-table td { padding: 10px 14px; border-bottom: 1px solid #f0dece; }
+    .data-table tr:nth-child(even) td { background: #fff7ef; }
+    .contact-box {
+      background: #fff; border: 1px solid #f0dece; border-radius: 12px;
+      padding: 20px 24px; margin-top: 8px;
+    }
+    .contact-box a { color: #c44b1a; text-decoration: none; }
+    .contact-box a:hover { text-decoration: underline; }
+    footer { margin-top: 48px; font-size: 13px; color: #b09070; text-align: center; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="brand">
+    <div class="brand-icon">🪔</div>
+    <span class="brand-name">Aaradhya</span>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: June 25, 2026</p>
+
+  <div class="intro">
+    Aaradhya is a Hindu devotional app that provides daily Panchang, aarti, bhajans, and
+    festival information. We are committed to protecting your privacy. This policy explains
+    what data we collect, why we collect it, and how it is used.
+  </div>
+
+  <!-- 1. Data We Collect -->
+  <h2>1. Information We Collect</h2>
+
+  <table class="data-table">
+    <thead>
+      <tr><th>Data</th><th>Purpose</th><th>Required?</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Phone number</strong></td>
+        <td>Account creation and login via OTP (Firebase Auth)</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td><strong>Name</strong></td>
+        <td>Personalise your in-app experience</td>
+        <td>Yes</td>
+      </tr>
+      <tr>
+        <td><strong>Date &amp; time of birth</strong></td>
+        <td>Optional personalisation (e.g., birth nakshatra)</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td><strong>Location (approximate)</strong></td>
+        <td>Calculate accurate sunrise, sunset, and Rahu Kaal for your city</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td><strong>Deity &amp; language preferences</strong></td>
+        <td>Customise content shown in the app</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td><strong>Notification preferences</strong></td>
+        <td>Deliver Panchang alerts, festival reminders, and aarti notifications</td>
+        <td>No</td>
+      </tr>
+      <tr>
+        <td><strong>Device &amp; crash data</strong></td>
+        <td>Diagnose errors and improve app stability (Sentry)</td>
+        <td>Automatic</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>We do <strong>not</strong> collect payment information, browsing history, contacts,
+  or any data unrelated to app functionality.</p>
+
+  <!-- 2. How We Use It -->
+  <h2>2. How We Use Your Information</h2>
+  <ul>
+    <li>Authenticate your account securely using your phone number.</li>
+    <li>Display accurate daily Panchang (tithi, nakshatra, muhurat) for your location.</li>
+    <li>Send timely notifications for festivals, Ekadashi, Purnima, and daily aarti reminders.</li>
+    <li>Remember your language, deity, and calendar system preferences across devices.</li>
+    <li>Identify and fix app crashes to improve reliability.</li>
+  </ul>
+  <p>We do <strong>not</strong> sell, rent, or share your personal data with third parties
+  for advertising or marketing purposes.</p>
+
+  <!-- 3. Third-Party Services -->
+  <h2>3. Third-Party Services</h2>
+  <p>Aaradhya uses the following trusted third-party services, each governed by their own
+  privacy policies:</p>
+  <ul>
+    <li><strong>Firebase (Google)</strong> — Phone number authentication and push
+      notifications. <a href="https://policies.google.com/privacy" target="_blank"
+      rel="noopener">Google Privacy Policy</a></li>
+    <li><strong>Amazon Web Services (AWS)</strong> — Secure backend hosting (Lambda,
+      API Gateway). <a href="https://aws.amazon.com/privacy/" target="_blank"
+      rel="noopener">AWS Privacy Policy</a></li>
+    <li><strong>Sentry</strong> — Anonymous crash reporting and error diagnostics.
+      <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy
+      Policy</a></li>
+  </ul>
+
+  <!-- 4. Location -->
+  <h2>4. Location Data</h2>
+  <p>If you grant location permission, Aaradhya uses your device GPS to determine your
+  city coordinates. This is used <em>solely</em> to calculate accurate Panchang timings
+  (sunrise, sunset, Rahu Kaal). Location data is:</p>
+  <ul>
+    <li>Stored locally on your device and in your account profile.</li>
+    <li>Never shared with advertisers or analytics platforms.</li>
+    <li>You can revoke location permission at any time in your device Settings.</li>
+  </ul>
+
+  <!-- 5. Notifications -->
+  <h2>5. Notifications</h2>
+  <p>Aaradhya may send local notifications for daily Panchang, upcoming festivals,
+  Ekadashi reminders, Purnima / Amavasya alerts, and morning / evening aarti times.
+  You can enable or disable each notification type individually from within the app, or
+  turn off all notifications from your device Settings at any time.</p>
+
+  <!-- 6. Data Retention -->
+  <h2>6. Data Retention &amp; Deletion</h2>
+  <p>Your account data is retained as long as your account is active. If you wish to
+  delete your account and all associated data, please contact us at the email below.
+  We will process deletion requests within 30 days.</p>
+
+  <!-- 7. Children -->
+  <h2>7. Children's Privacy</h2>
+  <p>Aaradhya is not directed at children under the age of 13. We do not knowingly collect
+  personal information from children under 13. If you believe a child has provided us with
+  personal information, please contact us and we will delete it promptly.</p>
+
+  <!-- 8. Security -->
+  <h2>8. Data Security</h2>
+  <p>We use industry-standard measures to protect your data, including encrypted HTTPS
+  connections, secure database storage on Neon (PostgreSQL), and Firebase's built-in
+  authentication security. No method of transmission over the internet is 100% secure,
+  but we take reasonable precautions to protect your information.</p>
+
+  <!-- 9. Changes -->
+  <h2>9. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. When we do, we will update the
+  "Last updated" date at the top of this page. Continued use of the app after changes
+  constitutes acceptance of the updated policy.</p>
+
+  <!-- 10. Contact -->
+  <h2>10. Contact Us</h2>
+  <div class="contact-box">
+    <p>If you have any questions or requests regarding your privacy, please contact:</p>
+    <p style="margin-top:12px">
+      <strong>Aaradhya App</strong><br/>
+      Email: <a href="mailto:niteshagarwal662@gmail.com">niteshagarwal662@gmail.com</a>
+    </p>
+  </div>
+
+  <footer>© 2026 Aaradhya. All rights reserved.</footer>
+
+</div>
+</body>
+</html>
